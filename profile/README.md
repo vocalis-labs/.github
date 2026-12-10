@@ -17,7 +17,7 @@ hands-free, and clean text appears wherever your cursor is: email, chat, documen
 
 | Project | What it is | Status |
 |---|---|---|
-| **[Vocalis](https://github.com/vocalis-labs/vocalis)** | Real-time voice typing for Windows in 100+ languages, with AI cleanup, mixed-language support and a personal dictionary. Rust + Tauri 2. | Stable [1.1.0](https://github.com/vocalis-labs/vocalis/releases/tag/v1.1.0) · Beta [1.1.1 Beta 1](https://github.com/vocalis-labs/vocalis/releases/tag/v1.1.1-beta.1) |
+| **[Vocalis](https://github.com/vocalis-labs/vocalis)** | Real-time voice typing for Windows in 100+ languages, with AI cleanup, mixed-language support and a personal dictionary. Rust + Tauri 2. | [1.2.0](https://github.com/vocalis-labs/vocalis/releases/latest), updates itself |
 
 ## What makes Vocalis different
 
@@ -43,7 +43,7 @@ We think voice software has to earn trust, so the rules are simple and checkable
 - **Every change is reviewed.** Nothing merges automatically; each pull request needs a maintainer's approval and passing checks.
 - **Every change is tested.** About 190 Rust tests, including thousands of recorded cases that pin how prompts, languages and learned corrections behave.
 - **Dependencies are watched.** Automated updates and security audits run weekly; updates that break the build are not merged.
-- **International standards.** [Conventional Commits](https://www.conventionalcommits.org), [Semantic Versioning](https://semver.org) with stable and beta channels, [Keep a Changelog](https://keepachangelog.com), the [Contributor Covenant](https://www.contributor-covenant.org) and coordinated vulnerability disclosure.
+- **International standards.** [Conventional Commits](https://www.conventionalcommits.org), [Semantic Versioning](https://semver.org) with stable releases only, [Keep a Changelog](https://keepachangelog.com), the [Contributor Covenant](https://www.contributor-covenant.org) and coordinated vulnerability disclosure.
 - **Releases are traceable.** Versions follow [Semantic Versioning](https://semver.org), every release has a changelog, and installers are published with SHA-256 checksums.
 
 ## Get involved

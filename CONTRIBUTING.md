@@ -14,7 +14,7 @@ repository (`CONTRIBUTING.md`); these rules apply to all of them:
 6. **Use the shared standards.** Commit messages and pull request titles follow
    [Conventional Commits 1.0](https://www.conventionalcommits.org/en/v1.0.0/),
    versions follow [Semantic Versioning 2.0](https://semver.org) with stable
-   and beta releases, and changelogs follow
+   releases only, and changelogs follow
    [Keep a Changelog 1.1](https://keepachangelog.com/en/1.1.0/).
 7. **English is the project language**, but nobody is turned away for
    writing in their own language.
