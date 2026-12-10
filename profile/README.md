@@ -23,7 +23,7 @@ hands-free, and clean text appears wherever your cursor is: email, chat, documen
 
 - **Types while you talk.** In hands-free mode each word lands at the cursor as you say it, and every sentence is tidied in place when you pause.
 - **Mixed languages, written correctly.** Say *"আজকে meeting টা cancel হয়ে গেছে"* and get exactly that: Bangla in Bangla letters, English in English letters. The same works for Hindi, Urdu, Arabic, Spanish and many more.
-- **Works in any app.** Browsers, Office, chat apps, terminals and editors, including windows running as administrator.
+- **Works in any app.** Browsers, Office, chat apps, terminals and code editors.
 - **Learns your words.** Fix a word once and Vocalis gets it right from then on. Names and terms go in a personal dictionary.
 
 ## Your data
