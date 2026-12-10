@@ -10,10 +10,25 @@ open-source projects, such as those of the Apache Software Foundation.
 |---|---|---|
 | **User** | Anyone who uses Vocalis | Report bugs, request features, help others |
 | **Contributor** | Anyone who has had an issue, review or pull request accepted | Everything a user can, plus propose changes |
-| **Triager** | Contributors invited to help sort issues | Label, close duplicates, ask for details |
-| **Maintainer** | Members of [@vocalis-labs/maintainers](https://github.com/orgs/vocalis-labs/teams/maintainers) | Review and merge pull requests, publish releases, enforce the Code of Conduct |
+| **Triager** | Members of `@vocalis-labs/triagers`: contributors invited to help sort issues | Label, close duplicates, ask for details |
+| **Maintainer** | Members of `@vocalis-labs/maintainers` | Review and merge pull requests, publish releases, enforce the Code of Conduct |
 
-Maintainers are listed in [.github/CODEOWNERS](.github/CODEOWNERS).
+## Teams
+
+Each role is a team in the [vocalis-labs](https://github.com/vocalis-labs)
+organization. Two smaller teams sit under the maintainers, for work that needs
+extra care:
+
+| Team | Access | Responsible for |
+|---|---|---|
+| `@vocalis-labs/maintainers` | Maintain | Reviewing and merging pull requests; the default reviewers in [CODEOWNERS](https://github.com/vocalis-labs/vocalis/blob/main/.github/CODEOWNERS) |
+| `@vocalis-labs/security` | Maintain, plus the organization's security manager role | Private vulnerability reports, security advisories and alerts, and reviews of encrypted storage and app permissions |
+| `@vocalis-labs/release` | Maintain | Beta and stable releases, and reviews of the release workflow and version tools |
+| `@vocalis-labs/triagers` | Triage | Labelling issues, closing duplicates and asking for missing details |
+
+[CODEOWNERS](https://github.com/vocalis-labs/vocalis/blob/main/.github/CODEOWNERS) decides which team is asked to review each
+file. Team membership changes follow the rules for becoming a maintainer
+below; triagers are invited by any maintainer.
 
 ## How decisions are made
 
@@ -45,7 +60,7 @@ asking.
 ## Releases
 
 Maintainers decide when to publish betas and stable releases, following
-the release process in [CONTRIBUTING.md](CONTRIBUTING.md#versions-and-releases).
+the release process in [CONTRIBUTING.md](https://github.com/vocalis-labs/vocalis/blob/main/CONTRIBUTING.md#versions-and-releases).
 
 ## Changing this document
 
