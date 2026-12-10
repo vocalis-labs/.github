@@ -17,7 +17,7 @@ hands-free, and clean text appears wherever your cursor is: email, chat, documen
 
 | Project | What it is | Status |
 |---|---|---|
-| **Vocalis** | Real-time voice typing for Windows in 100+ languages, with AI cleanup, mixed-language support and a personal dictionary. Rust + Tauri 2. | Preparing the first public release |
+| **[Vocalis](https://github.com/vocalis-labs/vocalis)** | Real-time voice typing for Windows in 100+ languages, with AI cleanup, mixed-language support and a personal dictionary. Rust + Tauri 2. | Stable [1.1.0](https://github.com/vocalis-labs/vocalis/releases/tag/v1.1.0) · Beta [1.1.1 Beta 1](https://github.com/vocalis-labs/vocalis/releases/tag/v1.1.1-beta.1) |
 
 ## What makes Vocalis different
 
@@ -48,7 +48,8 @@ We think voice software has to earn trust, so the rules are simple and checkable
 
 ## Get involved
 
-Bug reports, language fixes and ideas will be welcome as soon as the repository opens.
+Bug reports, language fixes and ideas are welcome: [open an issue](https://github.com/vocalis-labs/vocalis/issues/new/choose)
+or start a [discussion](https://github.com/vocalis-labs/vocalis/discussions).
 Please read our [Code of Conduct](https://github.com/vocalis-labs/.github/blob/main/CODE_OF_CONDUCT.md)
 and [contribution guide](https://github.com/vocalis-labs/.github/blob/main/CONTRIBUTING.md).
 
