@@ -1,26 +1,57 @@
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vocalis-labs/.github/main/profile/banner.png" alt="Vocalis: speak in any language, clean text appears at your cursor" width="100%">
+</p>
 
-<img src="https://raw.githubusercontent.com/vocalis-labs/.github/main/profile/logo.png" width="88" alt="Vocalis">
+<p align="center">
+  <a href="https://github.com/vocalis-labs/.github/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-1f1c18?style=flat-square"></a>
+  <img alt="Platform: Windows 10 and 11" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-1f1c18?style=flat-square">
+  <img alt="Built with Rust and Tauri 2" src="https://img.shields.io/badge/built%20with-Rust%20%2B%20Tauri%202-1f1c18?style=flat-square">
+  <img alt="Telemetry: none" src="https://img.shields.io/badge/telemetry-none-2f7d4f?style=flat-square">
+</p>
 
-## Vocalis Labs
+**Vocalis Labs** builds open-source voice tools for people who write in more than one language.
+Our first project is **Vocalis**, a voice typing app for Windows: hold a key and talk, or talk
+hands-free, and clean text appears wherever your cursor is: email, chat, documents, code editors.
 
-**Open-source voice typing for Windows.**<br>
-Speak in any language. Clean text appears at your cursor, in any app.
+## Projects
 
-</div>
+| Project | What it is | Status |
+|---|---|---|
+| **Vocalis** | Real-time voice typing for Windows in 100+ languages, with AI cleanup, mixed-language support and a personal dictionary. Rust + Tauri 2. | Preparing the first public release |
 
-### Vocalis
+## What makes Vocalis different
 
-- **Types while you talk.** Hands-free mode puts each word at the cursor as you say it and tidies every sentence when you pause.
-- **Made for mixed languages.** Bangla stays in Bangla letters, English stays in English letters, even in the same sentence. 100+ languages.
-- **Your key, your data.** Runs on Google's Gemini API with your own free key. No Vocalis server, no account, no telemetry. History is encrypted on your PC.
-- **Native and small.** Written in Rust with Tauri 2; a 5 MB installer.
+- **Types while you talk.** In hands-free mode each word lands at the cursor as you say it, and every sentence is tidied in place when you pause.
+- **Mixed languages, written correctly.** Say *"আজকে meeting টা cancel হয়ে গেছে"* and get exactly that: Bangla in Bangla letters, English in English letters. The same works for Hindi, Urdu, Arabic, Spanish and many more.
+- **Works in any app.** Browsers, Office, chat apps, terminals and editors, including windows running as administrator.
+- **Learns your words.** Fix a word once and Vocalis gets it right from then on. Names and terms go in a personal dictionary.
 
-The first public release is coming soon.
+## Your data
 
-### Get involved
+We think voice software has to earn trust, so the rules are simple and checkable in the source code:
 
-Ideas, bug reports, language fixes and code are welcome once the repository opens.
-Please report security problems privately through GitHub security advisories.
+| | |
+|---|---|
+| **No Vocalis server** | Audio and text go directly from your PC to Google's Gemini API, using your own API key. |
+| **No account, no telemetry** | Vocalis sends nothing about you or your usage anywhere. |
+| **Encrypted on your PC** | Keys, settings, history and recordings are encrypted with Windows DPAPI for your Windows account. |
+| **You decide what is kept** | History can be deleted automatically after a period you choose, or switched off. |
+| **Open source** | MIT licensed. Anyone can read, build and audit every line. |
 
-<sub>MIT licensed · Built in the open</sub>
+## How we work
+
+- **Every change is reviewed.** Nothing merges automatically; each pull request needs a maintainer's approval and passing checks.
+- **Every change is tested.** About 190 Rust tests, including thousands of recorded cases that pin how prompts, languages and learned corrections behave.
+- **Dependencies are watched.** Automated updates and security audits run weekly; updates that break the build are not merged.
+- **Releases are traceable.** Versions follow [Semantic Versioning](https://semver.org), every release has a changelog, and installers are published with SHA-256 checksums.
+
+## Get involved
+
+Bug reports, language fixes and ideas will be welcome as soon as the repository opens.
+Please read our [Code of Conduct](https://github.com/vocalis-labs/.github/blob/main/CODE_OF_CONDUCT.md)
+and [contribution guide](https://github.com/vocalis-labs/.github/blob/main/CONTRIBUTING.md).
+
+**Security:** please report vulnerabilities privately as described in our
+[security policy](https://github.com/vocalis-labs/.github/blob/main/SECURITY.md), never in a public issue.
+
+<sub>Vocalis is an independent project and is not affiliated with Google. "Gemini" is a trademark of Google LLC.</sub>
