@@ -22,7 +22,7 @@ hands-free, and clean text appears wherever your cursor is: email, chat, documen
 ## What makes Vocalis different
 
 - **Types while you talk.** In hands-free mode each word lands at the cursor as you say it, and every sentence is tidied in place when you pause.
-- **Mixed languages, written correctly.** Say *"আজকে meeting টা cancel হয়ে গেছে"* and get exactly that: Bangla in Bangla letters, English in English letters. The same works for Hindi, Urdu, Arabic, Spanish and many more.
+- **Mixed languages, written correctly.** Say "আজকে meeting টা cancel হয়ে গেছে" and get exactly that: Bangla in Bangla letters, English in English letters. The same works for Hindi, Urdu, Arabic, Spanish and many more.
 - **Works in any app.** Browsers, Office, chat apps, terminals and code editors.
 - **Learns your words.** Fix a word once and Vocalis gets it right from then on. Names and terms go in a personal dictionary.
 
@@ -30,7 +30,7 @@ hands-free, and clean text appears wherever your cursor is: email, chat, documen
 
 We think voice software has to earn trust, so the rules are simple and checkable in the source code:
 
-| | |
+| Promise | What it means |
 |---|---|
 | **No Vocalis server** | Audio and text go directly from your PC to Google's Gemini API, using your own API key. |
 | **No account, no telemetry** | Vocalis sends nothing about you or your usage anywhere. |
